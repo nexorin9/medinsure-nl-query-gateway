@@ -1,0 +1,35 @@
+nl:
+  confidence_threshold: 0.85
+
+audit:
+  log_dir: logs/
+
+anomaly:
+  zscore_threshold: 3.0
+  drift_threshold: 0.1
+  min_sample_size: 30
+
+schema:
+  field_aliases:
+    手术编码:
+      - surgery_code
+      - operation_code
+      - op_code
+    结算金额:
+      - total_amount
+      - settlement_amount
+      - fee
+    科室编码:
+      - department_code
+      - dept_code
+      - dept_no
+    疾病编码:
+      - disease_code
+      - icd_code
+      - diagnosis_code
+
+data:
+  source_mapping:
+    insurance_billing: sqlserver
+    department_info: mysql
+    icd_mapping: oracle

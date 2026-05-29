@@ -1,0 +1,58 @@
+# Environment
+.env
+.env.local
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+.tox/
+.nox/
+
+# Linting
+.mypy_cache/
+.ruff_cache/
+.ruff/
+*.log
+*.tmp
+*.temp
+
+# Project specific
+logs/
+data/
+score.json
+*.db
+*.sqlite
+
+# Node (if any)
+node_modules/
+package-lock.json
+yarn.lock
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
